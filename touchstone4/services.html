@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="page-services">
+  <a class="skip" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-wrap">
+    <a class="brand" href="index.html">
+      <img src="../assets/rescue-logo_c.png" alt="Twin Cities Animal Rescue"
+         width="144" height="133">
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Adoption, fostering, and volunteering</a></li>
+        <li><a href="about.html">About the rescue</a></li>
+        <li><a href="contact.html">Contact and interest form</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <h1>Adoption, fostering, and volunteering</h1>
+    <p class="intro">Learn what adoption, foster care, and volunteering involve before deciding how to help.</p>
+    <section class="card preference" aria-labelledby="preference-title">
+      <h2 id="preference-title">Find your next step</h2>
+      <p id="preference-help">Choose a way to help and get a suggested next step.
+        Only your interest is saved on this browser. You can clear it at any time.</p>
+      <div class="preference-controls">
+        <div>
+          <label for="preferred-interest">I’m interested in</label>
+          <select id="preferred-interest" aria-describedby="preference-help">
+            <option value="">Choose an interest</option>
+            <option value="adopt">Adopting a pet</option>
+            <option value="foster">Fostering an animal</option>
+            <option value="volunteer">Volunteering</option>
+          </select>
+        </div>
+        <button id="clear-interest" class="action action-alt" type="button">Clear saved interest</button>
+      </div>
+      <div class="recommendation" aria-live="polite">
+        <h3 id="recommendation-heading">Find the right next step</h3>
+        <p id="recommendation-detail">Choose an interest to see guidance before opening the form.</p>
+        <p><a class="action" id="recommendation-link" href="contact.html#interest">Open the interest form</a></p>
+        <p id="preference-status"></p>
+      </div>
+    </section>
+    <div class="content-row">
+<section class="card wide">
+  <h2>Adopt a pet</h2>
+  <ol>
+    <li>Send an interest inquiry to start a conversation.</li>
+    <li>Discuss your household and routines with the adoption team.</li>
+    <li>Arrange a meet-and-greet before deciding whether to adopt.</li>
+  </ol>
+  <div class="pet-pair">
+      <img src="../assets/rescue-pet_c.png" width="280" height="280"
+       alt="A golden-brown guinea pig looks toward the camera">
+  <figure>
+    <img src="../assets/rescue-pet-spotlight_c.png" width="280" height="280"
+         alt="A brown tabby cat with green eyes and upright ears">
+    <figcaption>Pet spotlight: a tabby cat. Ask the team about current
+      availability and whether a cat would fit your home.</figcaption>
+  </figure>
+      </div>
+</section>
+<section class="card">
+  <h2>Foster an animal</h2>
+  <p>Foster caregivers provide a temporary home and tell the rescue how the animal
+    is settling in. The team discusses household fit and the expected time commitment
+    before a placement.</p>
+</section>
+<section class="card">
+  <h2>Volunteer with the rescue</h2>
+  <ul>
+    <li>Transport animals or deliver donated supplies.</li>
+    <li>Welcome visitors and answer basic questions at adoption events.</li>
+    <li>Sort donations and prepare supplies for foster families.</li>
+  </ul>
+  <p><a href="contact.html#interest">Ask about adopting, fostering, or volunteering</a></p>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-wrap">
+    <p>Twin Cities Animal Rescue | Minneapolis–Saint Paul area</p>
+    <p>Educational website prototype.</p>
+    </div>
+  </footer>
+</body>
+</html>
