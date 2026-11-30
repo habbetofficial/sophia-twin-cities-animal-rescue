@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-contact">
+  <a class="skip" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/rescue-logo_c.png" alt="Twin Cities Animal Rescue"
+         width="144" height="133">
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Adoption, fostering, and volunteering</a></li>
+        <li><a href="about.html">About the rescue</a></li>
+        <li><a href="contact.html" aria-current="page">Contact and interest form</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <h1>Contact Twin Cities Animal Rescue</h1>
+    <p class="intro">Ask about helping an animal, contributing your time, or getting more information.</p>
+    <div class="content-row">
+<section class="card">
+  <h2>Service area and office hours</h2>
+  <p>Service area: Minneapolis, Saint Paul, and nearby communities.</p>
+  <p>Sample office hours: Monday to Friday, 10 a.m. to 4 p.m. Central Time.</p>
+</section>
+<section id="interest" class="card form-card">
+  <h2>Adoption, foster, and volunteer interest form</h2>
+  <p>Fields marked “required” must be completed. This is a demonstration;
+    use sample information only. The rescue does not receive these entries.</p>
+  <form action="contact.html#interest" method="get">
+    <fieldset>
+      <legend>Your contact details</legend>
+      <p><label for="full-name">Full name (required)</label><br>
+        <input id="full-name" name="name" type="text"
+               autocomplete="name" maxlength="100" required></p>
+      <p><label for="email">Email address (required)</label><br>
+        <input id="email" name="email" type="email"
+               autocomplete="email" maxlength="254" required></p>
+    </fieldset>
+    <fieldset>
+      <legend>How you would like to help</legend>
+      <p><label for="interest-type">Interest type (required)</label><br>
+        <select id="interest-type" name="interest" required>
+          <option value="">Choose one</option>
+          <option value="volunteer">Volunteer</option>
+          <option value="foster">Foster an animal</option>
+          <option value="adopt">Get adoption information</option>
+        </select></p>
+      <p><label for="availability">Days or times you are available (required)</label><br>
+        <input id="availability" name="availability" type="text"
+               maxlength="120" required></p>
+      <p><label for="experience">Experience with pets (required)</label><br>
+        <select id="experience" name="experience" required>
+          <option value="">Choose one</option>
+          <option value="beginner">No prior experience</option>
+          <option value="household">Cared for household pets</option>
+          <option value="rescue">Fostered or volunteered before</option>
+          <option value="other">Other experience</option>
+        </select></p>
+      <p><label for="message">Short message (optional, up to 500 characters)</label><br>
+        <textarea id="message" name="message" rows="4" cols="28"
+                  maxlength="500"></textarea></p>
+    </fieldset>
+    <p><button class="action" type="submit">Test interest form</button></p>
+  </form>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-wrap">
+    <p>Twin Cities Animal Rescue | Minneapolis–Saint Paul area</p>
+    <p>Educational website prototype.</p>
+    </div>
+  </footer>
+</body>
+</html>
